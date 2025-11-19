@@ -1,0 +1,36 @@
+.status-bar {
+  background: white;
+  border-top: 1px solid #e0e0e0;
+  padding: 8px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 13px;
+  height: 36px;
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.status-label {
+  color: #666;
+}
+
+.status-value {
+  color: #333;
+  font-weight: 500;
+}
+
+.status-value.analyzing {
+  color: #0078d4;
+  font-weight: 600;
+}
+
+.status-divider {
+  width: 1px;
+  height: 16px;
+  background: #e0e0e0;
+}
